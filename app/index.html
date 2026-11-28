@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BudgetBoard — Household Budget Dashboard</title>
+<meta name="description" content="BudgetBoard: a household budget dashboard that runs fully offline. Track income and spending, plan each category on a board, watch bills and grow savings goals.">
+<link rel="stylesheet" href="style.css">
+<script type="module" src="main.js"></script>
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="#/">
+    <span class="brand-mark" aria-hidden="true">▦</span>
+    <span class="brand-name">BudgetBoard</span>
+    <span class="brand-sub">Hartley Household</span>
+  </a>
+  <nav class="mainnav" aria-label="Main navigation">
+    <a href="#/" data-route="">Dashboard</a>
+    <a href="#/board" data-route="board">Budget Board</a>
+    <a href="#/transactions" data-route="transactions">Transactions</a>
+    <a href="#/bills" data-route="bills">Bills &amp; Calendar</a>
+    <a href="#/goals" data-route="goals">Savings Goals</a>
+    <a href="#/insights" data-route="insights">Insights</a>
+  </nav>
+  <div class="topbar-right">
+    <label class="month-picker">Month
+      <select id="monthSelect" aria-label="Budget month"></select>
+    </label>
+    <button id="resetBtn" class="btn btn-ghost" type="button">Reset demo data</button>
+  </div>
+</header>
+<main id="app" aria-live="polite"></main>
+<footer class="sitefoot">
+  <p><strong>BudgetBoard</strong> — your household money, on one board. Everything runs offline in your browser; your figures are saved only on this device, never sent anywhere.</p>
+  <p class="foot-links"><a href="#/">Dashboard</a> · <a href="#/board">Budget Board</a> · <a href="#/transactions">Transactions</a> · <a href="#/bills">Bills &amp; Calendar</a> · <a href="#/goals">Savings Goals</a> · <a href="#/insights">Insights</a></p>
+</footer>
+</body>
+</html>
